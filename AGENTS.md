@@ -44,6 +44,27 @@ Lee el JSON crudo. Por cada perfil:
   (`og_desc` + `header_text`). Usa la tabla de referencia de abajo. Si no
   tenes senal suficiente, pon la vertical en `Desconocido` y explicalo en
   `notes`. NO adivines con poca evidencia.
+
+  Antes de decidir, revisa EXPLICITAMENTE estas dos senales fuertes que
+  suelen estar dentro de `header_text` u `og_desc`:
+
+  1. **Categoria de Instagram**: IG muestra una etiqueta de categoria en los
+     perfiles business/creator (ej. "Health/beauty", "Fitness trainer",
+     "Chef", "Gamer", "Musician/band"). Si aparece una categoria ESPECIFICA,
+     es una senal directa de la vertical, usala. Ojo: las categorias
+     genericas ("Digital creator", "Public figure", "Personal blog",
+     "Blogger") NO determinan la vertical por si solas; ignoralas como senal.
+  2. **Dominio del link de la bio**: el texto suele incluir la URL que la
+     influencer puso en su bio (su web, tienda, Linktree, etc.). El dominio y
+     su ruta muchas veces revelan la vertical (ej. un dominio de coaching de
+     nutricion -> Fitness/nutricion; una tienda de ropa -> Fashion). Usa el
+     dominio como pista, pero NO abras ni navegues ese link (solo el texto que
+     ya viene extraido). Un Linktree o dominio generico sin contexto no
+     alcanza como senal.
+
+  Combina estas dos senales con el nombre, el handle y la bio. Si gracias a
+  la categoria o al dominio subis la confianza, mencionalo brevemente en
+  `notes` (ej. "categoria IG: Fitness trainer", "dominio bio: tienda de ropa").
 - **notes**: breve (opcional). Ej: "email ofuscado", "bio en portugues",
   "sin senal clara de vertical".
 
