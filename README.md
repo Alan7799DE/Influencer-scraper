@@ -4,7 +4,7 @@ Herramienta para **macOS** que recorre las pestañas de Instagram que tengas
 abiertas en una ventana de Google Chrome y te muestra, **en una tabla dentro del
 chat**, el usuario (**@**), el **email** (si está en la biografía) y la
 **vertical / subvertical** de cada influencer (por ejemplo: *Vertical: Mom –
-Subvertical: comedia*).
+Subvertical: comedy*). Las verticales y subverticales se muestran **en inglés**.
 
 La lee tu propia sesión de Chrome ya abierta: **no inicia sesión, no abre
 publicaciones y no toca ninguna otra pestaña**. Solo lee lo que ya está en
@@ -92,7 +92,7 @@ Y eso es todo. Codex se encarga del resto:
 
   | @ | URL | Email | Vertical | Subvertical | Notas |
   |---|-----|-------|----------|-------------|-------|
-  | @mama.risas | https://instagram.com/mama.risas/ | hola@correo.com | Mom | comedia | |
+  | @mama.risas | https://instagram.com/mama.risas/ | hola@correo.com | Mom | comedy | |
   | @fitcris | https://instagram.com/fitcris/ | | Fitness | gym | sin email |
 
 - 📄 Además, **siempre** se genera un archivo Excel con el mismo resultado y

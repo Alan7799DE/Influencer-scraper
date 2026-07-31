@@ -42,8 +42,12 @@ Lee el JSON crudo. Por cada perfil:
   com", "nombre [at] dominio"). Si no hay email claro, deja el campo vacio.
 - **vertical / subvertical**: inferilo del nombre, el handle y la bio
   (`og_desc` + `header_text`). Usa la tabla de referencia de abajo. Si no
-  tenes senal suficiente, pon la vertical en `Desconocido` y explicalo en
-  `notes`. NO adivines con poca evidencia.
+  tenes senal suficiente, pon la vertical en `Unknown` y explicalo en
+  `notes`. NO adivines con poca evidencia. **Los valores de `vertical` y
+  `subvertical` van SIEMPRE en ingles**, tanto en la tabla del chat como en el
+  Excel, aunque la bio del perfil este en espanol, portugues u otro idioma
+  (ej. `comedy`, no `comedia`; `nutrition`, no `nutricion`; `Unknown`, no
+  `Desconocido`).
 
   Antes de decidir, revisa EXPLICITAMENTE estas dos senales fuertes que
   suelen estar dentro de `header_text` u `og_desc`:
@@ -57,7 +61,7 @@ Lee el JSON crudo. Por cada perfil:
   2. **Dominio del link de la bio**: el texto suele incluir la URL que la
      influencer puso en su bio (su web, tienda, Linktree, etc.). El dominio y
      su ruta muchas veces revelan la vertical (ej. un dominio de coaching de
-     nutricion -> Fitness/nutricion; una tienda de ropa -> Fashion). Usa el
+     nutricion -> Fitness/nutrition; una tienda de ropa -> Fashion). Usa el
      dominio como pista, pero NO abras ni navegues ese link (solo el texto que
      ya viene extraido). Un Linktree o dominio generico sin contexto no
      alcanza como senal.
@@ -70,25 +74,28 @@ Lee el JSON crudo. Por cada perfil:
 
 ### Verticales de referencia (guia, no es cerrada)
 
-| Vertical | Subverticales tipicas |
-|----------|-----------------------|
-| Mom | comedia, educacion, lifestyle, embarazo, crianza |
-| Fitness | gym, yoga, running, nutricion, crossfit |
-| Beauty | maquillaje, skincare, cabello, unas |
-| Food | recetas, reposteria, restaurantes, vegano |
-| Fashion | streetwear, lujo, thrifting, moda masculina |
-| Travel | aventura, lujo, mochilero, gastronomico |
-| Gaming | streaming, esports, reviews, mobile |
-| Tech | gadgets, IA, programacion, reviews |
-| Finance | inversiones, cripto, ahorro, emprendimiento |
-| Comedy | sketches, memes, standup |
-| Pets | perros, gatos, adiestramiento |
-| Home/Deco | interiorismo, DIY, organizacion |
-| Health | salud mental, medicina, bienestar |
-| Music/Dance | baile, produccion, covers |
-| Sports | futbol, basket, running, extremos |
+Las verticales y subverticales se escriben SIEMPRE en ingles (ver tabla).
 
-Podes crear una vertical nueva si el perfil claramente no encaja en ninguna.
+| Vertical | Typical subverticals |
+|----------|----------------------|
+| Mom | comedy, education, lifestyle, pregnancy, parenting |
+| Fitness | gym, yoga, running, nutrition, crossfit |
+| Beauty | makeup, skincare, hair, nails |
+| Food | recipes, baking, restaurants, vegan |
+| Fashion | streetwear, luxury, thrifting, menswear |
+| Travel | adventure, luxury, backpacking, culinary |
+| Gaming | streaming, esports, reviews, mobile |
+| Tech | gadgets, AI, programming, reviews |
+| Finance | investing, crypto, saving, entrepreneurship |
+| Comedy | sketches, memes, standup |
+| Pets | dogs, cats, training |
+| Home/Deco | interior design, DIY, organization |
+| Health | mental health, medicine, wellness |
+| Music/Dance | dance, production, covers |
+| Sports | soccer, basketball, running, extreme |
+
+Podes crear una vertical nueva (tambien en ingles) si el perfil claramente no
+encaja en ninguna.
 
 ## Paso 4 — Mostrar la tabla en el chat (resultado principal)
 
@@ -97,7 +104,7 @@ una tabla Markdown con una fila por influencer y estas columnas, en este orden:
 
 | @ | URL | Email | Vertical | Subvertical | Notas |
 |---|-----|-------|----------|-------------|-------|
-| @ejemplo | https://instagram.com/ejemplo/ | hola@correo.com | Mom | comedia | |
+| @ejemplo | https://instagram.com/ejemplo/ | hola@correo.com | Mom | comedy | |
 
 Reglas de la tabla:
 - Una fila por perfil. Si un dato no existe, deja la celda vacia (no pongas
@@ -116,7 +123,7 @@ Excel (no lo hagas opcional). El JSON tiene una fila por perfil:
 ```json
 [
   {"handle":"@ejemplo","email":"hola@correo.com","vertical":"Mom",
-   "subvertical":"comedia","notes":"","url":"https://instagram.com/ejemplo/"}
+   "subvertical":"comedy","notes":"","url":"https://instagram.com/ejemplo/"}
 ]
 ```
 
