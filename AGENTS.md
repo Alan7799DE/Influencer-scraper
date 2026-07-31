@@ -74,20 +74,23 @@ Podes crear una vertical nueva si el perfil claramente no encaja en ninguna.
 El resultado se ENTREGA como una **tabla en el chat**, no como archivo. Presenta
 una tabla Markdown con una fila por influencer y estas columnas, en este orden:
 
-| @ | Email | Vertical | Subvertical | Notas |
-|---|-------|----------|-------------|-------|
-| @ejemplo | hola@correo.com | Mom | comedia | |
+| @ | URL | Email | Vertical | Subvertical | Notas |
+|---|-----|-------|----------|-------------|-------|
+| @ejemplo | https://instagram.com/ejemplo/ | hola@correo.com | Mom | comedia | |
 
 Reglas de la tabla:
 - Una fila por perfil. Si un dato no existe, deja la celda vacia (no pongas
   "N/A" ni inventes).
+- La columna **URL** (al lado del @) usa el campo `url` del JSON crudo tal cual
+  (ya viene por cada perfil). No la inventes ni la construyas a mano.
 - Ordena las filas por Vertical y luego por @, para que sea facil de leer.
 - Debajo de la tabla, agrega un resumen corto de 1-2 lineas: cuantos perfiles
   en total, cuantos con email, y las verticales encontradas.
 
-**No escribas ningun archivo por defecto.** Solo despues de mostrar la tabla,
-ofrece de forma opcional: "Si queres, tambien puedo guardarlo como Excel."
-Si la usuaria acepta, recien ahi arma el JSON clasificado y corre el helper:
+## Paso 5 — Guardar el Excel y mostrar el link (siempre)
+
+Despues de mostrar la tabla, **siempre** arma el JSON clasificado y genera el
+Excel (no lo hagas opcional). El JSON tiene una fila por perfil:
 
 ```json
 [
@@ -99,6 +102,13 @@ Si la usuaria acepta, recien ahi arma el JSON clasificado y corre el helper:
 ```bash
 python3 influencer_tool.py write-xlsx --in data/clasificado.json --out data/influencers.xlsx
 ```
+
+Luego, **debajo de la tabla**, muestra siempre el link al archivo generado para
+que la usuaria pueda abrirlo si quiere, por ejemplo:
+
+> 📄 Excel generado: [data/influencers.xlsx](data/influencers.xlsx)
+
+Usa la ruta real que devolvio el helper (`--out`).
 
 ## Reglas
 
