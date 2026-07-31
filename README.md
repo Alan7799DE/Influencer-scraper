@@ -90,13 +90,13 @@ Y eso es todo. Codex se encarga del resto:
 - 🧠 Clasifica cada uno (vertical y subvertical) y busca el email en la bio.
 - 📊 Te muestra el **resultado como una tabla en el chat**, así:
 
-  | @ | Email | Vertical | Subvertical | Notas |
-  |---|-------|----------|-------------|-------|
-  | @mama.risas | hola@correo.com | Mom | comedia | |
-  | @fitcris | | Fitness | gym | sin email |
+  | @ | URL | Email | Vertical | Subvertical | Notas |
+  |---|-----|-------|----------|-------------|-------|
+  | @mama.risas | https://instagram.com/mama.risas/ | hola@correo.com | Mom | comedia | |
+  | @fitcris | https://instagram.com/fitcris/ | | Fitness | gym | sin email |
 
-Si además querés el resultado en un archivo Excel, simplemente pedíselo a Codex
-después de ver la tabla ("guardámelo en Excel").
+- 📄 Además, **siempre** se genera un archivo Excel con el mismo resultado y
+  Codex te deja el link debajo de la tabla, por si querés abrirlo.
 
 ---
 

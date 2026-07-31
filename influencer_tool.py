@@ -153,7 +153,7 @@ def cmd_write_xlsx(args):
     wb = Workbook()
     ws = wb.active
     ws.title = "Influencers"
-    headers = ["Handle (@)", "Email", "Vertical", "Subvertical", "Notas", "URL"]
+    headers = ["Handle (@)", "URL", "Email", "Vertical", "Subvertical", "Notas"]
     ws.append(headers)
     header_font = Font(bold=True, color="FFFFFF")
     fill = PatternFill("solid", fgColor="4472C4")
@@ -164,14 +164,14 @@ def cmd_write_xlsx(args):
     for r in rows:
         ws.append([
             r.get("handle", ""),
+            r.get("url", ""),
             r.get("email", ""),
             r.get("vertical", ""),
             r.get("subvertical", ""),
             r.get("notes", ""),
-            r.get("url", ""),
         ])
 
-    widths = [22, 32, 18, 22, 40, 45]
+    widths = [22, 45, 32, 18, 22, 40]
     for i, w in enumerate(widths, start=1):
         ws.column_dimensions[chr(64 + i)].width = w
     ws.freeze_panes = "A2"
