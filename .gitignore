@@ -1,0 +1,9 @@
+# Archivos generados al usar la herramienta
+data/*.json
+data/*.xlsx
+data/*.csv
+
+# Sistema / editores
+.DS_Store
+__pycache__/
+*.pyc
